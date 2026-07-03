@@ -1,8 +1,3 @@
-OsuNet is the primary package for working with the osu!api v1.
-
-
-## Installation
-
 ### via NuGet Package Manager
 
 ```powershell
