@@ -1,5 +1,3 @@
-# OsuNet Documentation
-
 OsuNet is a C# library for interacting with the [osu!api v1](https://github.com/ppy/osu-api/wiki). It provides convenient, type-safe access to osu! game data, including information on beatmaps, users, scores, multiplayer matches, and replays.
 
 
