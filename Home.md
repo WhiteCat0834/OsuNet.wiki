@@ -11,3 +11,76 @@ OsuNet is a C# library for interacting with the [osu!api v1](https://github.com/
 - Retrieving multiplayer match information
 - Retrieving and decoding replays
 - Generating .osr files from API data (needs OsuNet.Replays)
+
+
+## Project structure
+
+```
+src/
+├── Directory.Build.props          # General build settings
+├── OsuNet/                        # Core API library
+│   ├── Abstractions/
+│   │   └── IOsuApi.cs
+│   ├── Converters/                # JSON converters
+│   │   └── OsuBoolConverter.cs
+│   ├── Enums/
+│   │   ├── ApproveStatus.cs
+│   │   ├── BeatmapMode.cs
+│   │   ├── Genre.cs
+│   │   ├── Language.cs
+│   │   ├── Mods.cs
+│   │   ├── Scoring.cs
+│   │   ├── Team.cs
+│   │   └── TeamType.cs
+│   ├── Extensions/
+│   │   ├── BeatmapExtension.cs
+│   │   ├── ScoreExtension.cs
+│   │   ├── UserBestExtension.cs
+│   │   ├── UserExtension.cs
+│   │   └── UserRecentExtension.cs
+│   ├── Models/
+│   │   ├── Info/
+│   │   │   ├── EventInfo.cs
+│   │   │   ├── GameInfo.cs
+│   │   │   ├── MatchInfo.cs
+│   │   │   └── ScoreInfo.cs
+│   │   ├── Options/               # Query options
+│   │   │   ├── GetBeatmapsOptions.cs
+│   │   │   ├── GetMatchOptions.cs
+│   │   │   ├── GetReplayOptions.cs
+│   │   │   ├── GetScoresOptions.cs
+│   │   │   ├── GetUserBestOptions.cs
+│   │   │   ├── GetUserOptions.cs
+│   │   │   └── GetUserRecentOptions.cs
+│   │   ├── Beatmap.cs
+│   │   ├── Match.cs
+│   │   ├── Replay.cs
+│   │   ├── Score.cs
+│   │   ├── User.cs
+│   │   ├── UserBest.cs
+│   │   └── UserRecent.cs
+│   ├── OsuApi.cs                  # Main API class
+│   └── OsuNet.csproj
+└── OsuNet.Replays/                # Additional library for working with replays
+    ├── Abstractions/
+    │   └── IOsuOsrService.cs
+    ├── Enums/                     # Keys for different gamemodes
+    │   ├── CatchKeys.cs
+    │   ├── ManiaKeys.cs
+    │   ├── OsuKeys.cs
+    │   └── TaikoKeys.cs
+    ├── Extensions/
+    │   ├── OsuApiExtensions.cs
+    │   └── ReplayExtensions.cs
+    ├── Models/
+    │   ├── ReplayData.cs
+    │   └── ReplayFrame.cs
+    ├── Services/
+    │   └── OsuOsrService.cs
+    ├── Utils/
+    │   ├── CryptoHelper.cs
+    │   ├── SerializationWriter.cs
+    │   ├── Enums/
+    │   └── SevenZip/
+    └── OsuNet.Replays.csproj
+```
