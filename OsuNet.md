@@ -56,3 +56,30 @@ public class Program {
     }
 }
 ```
+
+
+## Additional information
+
+You might find yourself in a situation where you want to retrieve top scores and map information.  
+Since map data isn't included in the score details, you can make a second request, this time to fetch the beatmap itself.
+
+**Example:**
+
+```cs
+ulong beatmapId = 1;
+BeatmapMode mode = 0;
+
+Score[] scores = await api.GetScoresAsync(new GetScoresOptions() {
+    BeatmapId = beatmapId,
+    Mode = mode
+});
+
+Beatmap beatmap = (await api.GetBeatmapsAsync(new GetBeatmapsOptions() {
+    BeatmapId = map
+})).FirstOrDefault();
+
+
+Console.WriteLine(beatmap.Title);
+Console.WriteLine(scores[0].Username);
+Console.WriteLine(scores[0].TotalScore);
+```
