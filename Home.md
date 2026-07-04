@@ -1,4 +1,4 @@
-OsuNet is a C# library for interacting with the [osu!api v1](https://github.com/ppy/osu-api/wiki). It provides convenient, type-safe access to osu! game data, including information on beatmaps, users, scores, multiplayer matches, and replays.
+[OsuNet](https://github.com/WhiteCat0834/OsuNet/wiki/OsuNet) is a C# library for interacting with the [osu!api v1](https://github.com/ppy/osu-api/wiki). It provides convenient, type-safe access to osu! game data, including information on beatmaps, users, scores, multiplayer matches, and replays.
 
 
 ## Key Features
@@ -10,7 +10,7 @@ OsuNet is a C# library for interacting with the [osu!api v1](https://github.com/
 - Retrieving score information for a beatmap
 - Retrieving multiplayer match information
 - Retrieving and decoding replays
-- Generating .osr files from API data (needs OsuNet.Replays)
+- Generating .osr files from API data (needs [OsuNet.Replays](https://github.com/WhiteCat0834/OsuNet/wiki/OsuNet.Replays))
 
 
 ## Project structure
