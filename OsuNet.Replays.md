@@ -77,7 +77,7 @@ await File.WriteAllBytesAsync("replay.osr", osrBytes);
 This ways is recommended.
 
 
-#### Second option:
+#### Second way:
 
 ```cs
 using OsuNet;
@@ -98,4 +98,5 @@ await File.WriteAllBytesAsync("replay.osr", osrBytes);
 
 > [!CAUTION]
 > Keep in mind the request limit for replays! (maximum of 10 replays per minute)
+> If you need more requests, please pay attention to this [message](https://github.com/ppy/osu-api/wiki#terms-of-use)
 
