@@ -54,9 +54,9 @@ foreach (var frame in data.ReplayFrames.Take(10)) {
 
 ### Build .osr file:
 
-There are two ways to build an .osr file. They differ very little, but I recommend using the first method.
+There are two ways to build an .osr file. They differ very little, but I recommend using the first way.
 
-#### First ways:
+#### First way:
 
 ```cs
 using OsuNet;
