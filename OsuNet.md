@@ -1,4 +1,4 @@
-OsuNet is the core library that allows you to send API requests to the osu!api v1
+OsuNet is the core library that allows you to send API requests to the [osu!api v1](https://github.com/ppy/osu-api/wiki)
 
 
 ## Installation
