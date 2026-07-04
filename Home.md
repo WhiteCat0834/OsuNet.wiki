@@ -10,7 +10,7 @@
 - Retrieving score information for a beatmap
 - Retrieving multiplayer match information
 - Retrieving replay information 
-- Decode replay (needs [OsuNet.Replays][osunet.replays])
+- Decode replays (needs [OsuNet.Replays][osunet.replays])
 - Build .osr files from API data (needs [OsuNet.Replays][osunet.replays])
 
 
