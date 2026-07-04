@@ -87,5 +87,5 @@ src/
 ```
 
 [osuapi]: https://github.com/ppy/osu-api/wiki
-[osunet]: https://github.com/WhiteCat0834/OsuNet/wiki/OsuNet
+[osunet]: https://github.com/WhiteCat0834/OsuNet
 [osunet.replays]: https://github.com/WhiteCat0834/OsuNet/wiki/OsuNet.Replays
