@@ -17,13 +17,6 @@ dotnet add package OsuNet
 ```
 
 
-### via PackageReference in .csproj
-
-```xml
-<PackageReference Include="OsuNet" Version="3.1.0" />
-```
-
-
 ## Usage Example
 
 Before you can start using the library, you must obtain a [token](https://osu.ppy.sh/p/api/). You can also log in to your Osu account in advance.
