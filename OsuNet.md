@@ -42,7 +42,7 @@ public class Program {
             return;
         }
 
-        Beatmap beatmap = (await api.GetBeatmapsAsync(new GetBeatmapsOptions() {
+        Beatmap beatmap = (await api.Beatmaps.GetBeatmapsAsync(new GetBeatmapsOptions() {
             BeatmapId = beatmapId
         })).FirstOrDefault();
 
@@ -69,12 +69,12 @@ Since map data isn't included in the score details, you can make a second reques
 ulong beatmapId = 1;
 BeatmapMode mode = 0;
 
-Score[] scores = await api.GetScoresAsync(new GetScoresOptions() {
+Score[] scores = await api.Scores.GetScoresAsync(new GetScoresOptions() {
     BeatmapId = beatmapId,
     Mode = mode
 });
 
-Beatmap beatmap = (await api.GetBeatmapsAsync(new GetBeatmapsOptions() {
+Beatmap beatmap = (await api.Beatmaps.GetBeatmapsAsync(new GetBeatmapsOptions() {
     BeatmapId = map
 })).FirstOrDefault();
 
