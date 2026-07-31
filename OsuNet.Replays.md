@@ -54,10 +54,6 @@ foreach (var frame in data.ReplayFrames.Take(10)) {
 
 ### Build .osr file:
 
-There are two ways to build an .osr file. They differ very little, but I recommend using the first way.
-
-#### First way:
-
 ```cs
 using OsuNet;
 using OsuNet.Replays.Extensions;
@@ -66,26 +62,6 @@ OsuApi api = new OsuApi("YOUR_TOKEN");
 IOsuOsrService osrService = api.CreateOsuOsrService();
 
 byte[] osrBytes = await osrService.GetOsrByteAsync(new GetReplayOptions()
-{
-    BeatmapId = 75,
-    User = "WhiteCat0834"
-});
-
-// Save as file
-await File.WriteAllBytesAsync("replay.osr", osrBytes);
-```
-This ways is recommended.
-
-
-#### Second way:
-
-```cs
-using OsuNet;
-using OsuNet.Replays.Extensions;
-
-OsuApi api = new OsuApi("YOUR_TOKEN");
-
-byte[] osrBytes = await api.GetOsrByteAsync(new GetReplayOptions()
 {
     BeatmapId = 75,
     User = "WhiteCat0834"
