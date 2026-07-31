@@ -21,6 +21,12 @@ src/
 ├── Directory.Build.props          # General build settings
 ├── OsuNet/                        # Core API library
 │   ├── Abstractions/
+│   │   ├── IApiRequester.cs
+│   │   ├── IBeatmapModule.cs
+│   │   ├── IMultiplayerModule.cs
+│   │   ├── IReplayModule.cs
+│   │   ├── IScoresModule.cs
+│   │   ├── IUserModule.cs
 │   │   └── IOsuApi.cs
 │   ├── Converters/                # JSON converters
 │   │   └── OsuBoolConverter.cs
@@ -60,6 +66,14 @@ src/
 │   │   ├── User.cs
 │   │   ├── UserBest.cs
 │   │   └── UserRecent.cs
+│   ├── Modules/
+│   │   ├── BeatmapsModule.cs
+│   │   ├── MultiplayerModule.cs
+│   │   ├── ReplayModule.cs
+│   │   ├── ScoresModule.cs
+│   │   └── UserModule.cs
+│   ├── Utils/
+│   │   └── QueryBuilder.cs
 │   ├── OsuApi.cs                  # Main API class
 │   └── OsuNet.csproj
 └── OsuNet.Replays/                # Additional library for working with replays
