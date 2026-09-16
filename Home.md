@@ -42,6 +42,7 @@ src/
 │   ├── Extensions/
 │   │   ├── BeatmapExtension.cs
 │   │   ├── ScoreExtension.cs
+│   │   ├── ScoreInfoExtension.cs
 │   │   ├── UserBestExtension.cs
 │   │   ├── UserExtension.cs
 │   │   └── UserRecentExtension.cs
