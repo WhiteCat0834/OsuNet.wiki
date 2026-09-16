@@ -51,7 +51,7 @@ src/
 │   │   │   ├── GameInfo.cs
 │   │   │   ├── MatchInfo.cs
 │   │   │   └── ScoreInfo.cs
-│   │   ├── Options/               # Query options
+│   │   ├── Options/                    # Query options
 │   │   │   ├── GetBeatmapsOptions.cs
 │   │   │   ├── GetMatchOptions.cs
 │   │   │   ├── GetReplayOptions.cs
@@ -75,6 +75,7 @@ src/
 │   ├── Utils/
 │   │   └── QueryBuilder.cs
 │   ├── OsuApi.cs                  # Main API class
+│   ├── OsuApiRequester.cs
 │   └── OsuNet.csproj
 └── OsuNet.Replays/                # Additional library for working with replays
     ├── Abstractions/
