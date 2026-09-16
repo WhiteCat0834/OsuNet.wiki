@@ -41,7 +41,7 @@ Replay replay = await api.GetReplayAsync(new GetReplayOptions() {
 });
 
 // Decode Replay
-ReplayData data = await replay.DecodeAsync();
+ReplayData data = replay.Decode();
 
 Console.WriteLine($"Count of frames: {data.ReplayFrames.Count}");
 Console.WriteLine($"Seed: {data.Seed}");
