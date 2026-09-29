@@ -29,7 +29,9 @@ src/
 │   │   ├── IUserModule.cs
 │   │   └── IOsuApi.cs
 │   ├── Converters/                # JSON converters
-│   │   └── OsuBoolConverter.cs
+│   │   ├── MatchInfoConverter.cs
+│   │   ├── OsuBoolConverter.cs
+│   │   └── OsuDateTimeConverter.cs
 │   ├── Enums/
 │   │   ├── ApproveStatus.cs
 │   │   ├── BeatmapMode.cs
